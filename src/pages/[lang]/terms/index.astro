@@ -1,0 +1,27 @@
+---
+import Legal from '../../../layouts/Legal.astro';
+import { LANGS, t, type Lang } from '../../../i18n';
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const p = t(lang).legal.terms;
+const EULA = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+---
+
+<Legal lang={lang} page="terms" title={`${p.title[0].toUpperCase()}${p.title.slice(1)} · splitlab°`} description={p.description} heading={p.title} intro={p.intro}>
+  <p class="eula"><a href={EULA} rel="noopener">{p.eula}</a></p>
+  {
+    p.sections.map((s) => (
+      <section>
+        <h2>{s.h}</h2>
+        {s.p.map((x) => <p>{x}</p>)}
+      </section>
+    ))
+  }
+</Legal>
+
+<style>
+  .eula {
+    margin-top: 16px;
+    font-weight: 600;
+  }
+</style>

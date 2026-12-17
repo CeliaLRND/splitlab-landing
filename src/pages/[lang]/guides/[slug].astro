@@ -1,0 +1,236 @@
+---
+import { render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import AppStoreButton from '../../../components/AppStoreButton.astro';
+import { HTML_LANG, LANGS, pathFor, t, type Lang } from '../../../i18n';
+import { guidesFor, minutes, type Guide } from '../../../lib/guides';
+import { articleLd, breadcrumbLd } from '../../../lib/seo';
+import { guideArt, guideOg } from '../../../lib/guideArt';
+import { Picture } from 'astro:assets';
+
+export async function getStaticPaths() {
+  const out = [];
+  for (const lang of LANGS) {
+    const guides = await guidesFor(lang);
+    for (const g of guides) out.push({ params: { lang, slug: g.slug[lang] }, props: { guide: g, others: guides.filter((x) => x.id !== g.id) } });
+  }
+  return out;
+}
+const lang = Astro.params.lang as Lang;
+const { guide, others } = Astro.props as { guide: Guide; others: Guide[] };
+const d = t(lang);
+const data = guide.entry.data;
+const { Content } = await render(guide.entry);
+const art = guideArt(lang, guide.id);
+const path = pathFor(lang, `guide:${guide.id}`);
+const date = new Intl.DateTimeFormat(HTML_LANG[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(data.updated);
+const ld = [
+  articleLd(Astro.site!, lang, { title: data.title, description: data.description, path, published: data.published, updated: data.updated }),
+  breadcrumbLd(Astro.site!, [
+    { name: 'splitlab°', path: pathFor(lang, 'home') },
+    { name: d.nav.guides, path: pathFor(lang, 'guides') },
+    { name: data.title, path },
+  ]),
+];
+---
+
+<Base lang={lang} page={`guide:${guide.id}`} title={data.seoTitle ?? `${data.title} · splitlab°`} description={data.description} jsonLd={ld} image={guideOg(lang, guide.id)}>
+  <Header lang={lang} page={`guide:${guide.id}`} />
+  <main id="main">
+    <article class="guide">
+      <nav class="crumbs" aria-label={d.nav.guides}><a href={pathFor(lang, 'guides')}>{d.guide.back}</a></nav>
+      <h1>{data.title}</h1>
+      <p class="meta">
+        {d.guide.updated} <time datetime={data.updated.toISOString().slice(0, 10)}>{date}</time> · {minutes(guide.entry.body)}
+        {d.guide.reading}
+      </p>
+      {
+        art && (
+          <Picture
+            src={art}
+            alt=""
+            class="art"
+            widths={[720, 1080, 1440]}
+            sizes="(max-width: 760px) 100vw, 720px"
+            formats={['avif', 'webp']}
+            loading="eager"
+            fetchpriority="high"
+          />
+        )
+      }
+      <div class="prose">
+        <Content />
+      </div>
+      <aside class="cta">
+        <h2>{d.guide.ctaTitle}</h2>
+        <p>{d.guide.ctaBody}</p>
+        <AppStoreButton lang={lang} size="l" />
+      </aside>
+    </article>
+    <section class="more" aria-labelledby="more-t">
+      <h2 id="more-t">{d.guide.more}</h2>
+      <ul>
+        {
+          others.map((o) => (
+            <li>
+              <a href={pathFor(lang, `guide:${o.id}`)}>
+                {(() => {
+                  const a = guideArt(lang, o.id);
+                  return a && <Picture src={a} alt="" class="thumb" widths={[360, 540, 720]} sizes="(max-width: 760px) 100vw, 360px" formats={['avif', 'webp']} />;
+                })()}
+                <b>{o.entry.data.title}</b>
+                <span>{o.entry.data.description}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </main>
+  <Footer lang={lang} page={`guide:${guide.id}`} />
+</Base>
+
+<style>
+  .guide {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: clamp(32px, 6vh, 72px) var(--gutter) 0;
+  }
+  .crumbs a {
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  h1 {
+    margin-top: 18px;
+    font-size: clamp(34px, 5.4vw, 58px);
+  }
+  .meta {
+    margin-top: 14px;
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+  .art {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 28px 0 8px;
+    border-radius: var(--r-l);
+  }
+  .prose {
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  .prose :global(h2) {
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 52px 0 16px;
+  }
+  .prose :global(h3) {
+    font-family: var(--body);
+    text-transform: none;
+    letter-spacing: -0.01em;
+    font-size: 20px;
+    margin: 32px 0 8px;
+  }
+  .prose :global(p),
+  .prose :global(ul),
+  .prose :global(ol) {
+    margin: 0 0 16px;
+  }
+  .prose :global(li) {
+    margin-bottom: 8px;
+  }
+  .prose :global(li::marker) {
+    color: var(--accent);
+  }
+  .prose :global(strong) {
+    font-weight: 650;
+  }
+  .prose :global(blockquote) {
+    margin: 24px 0;
+    padding: 18px 20px;
+    border-radius: var(--r-m);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 16px;
+  }
+  .prose :global(blockquote p) {
+    margin: 0;
+  }
+  .cta {
+    margin: 56px 0 0;
+    padding: clamp(24px, 4vw, 40px);
+    border-radius: var(--r-xl);
+    background: var(--surface);
+    display: grid;
+    justify-items: start;
+    gap: 14px;
+  }
+  .cta h2 {
+    font-size: clamp(24px, 3vw, 34px);
+  }
+  .cta p {
+    color: var(--text-muted);
+    max-width: 44ch;
+  }
+  .more {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: clamp(56px, 10vh, 112px) var(--gutter);
+    display: grid;
+    gap: 18px;
+  }
+  .more h2 {
+    font-size: 24px;
+  }
+  .more ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .more a {
+    height: 100%;
+    display: grid;
+    align-content: start;
+    gap: 6px;
+    padding: 10px 10px 18px;
+    border-radius: var(--r-m);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .more a:active {
+    transform: scale(0.98);
+  }
+  .more b,
+  .more span {
+    padding: 0 8px;
+  }
+  .more .thumb {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 8px;
+    border-radius: calc(var(--r-m) - 6px);
+  }
+  @media (max-width: 600px) {
+    .more ul {
+      grid-template-columns: 1fr;
+    }
+  }
+  .more span {
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .more a:hover b {
+      color: var(--accent-ink);
+    }
+  }
+</style>

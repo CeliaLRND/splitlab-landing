@@ -1,0 +1,18 @@
+---
+import Legal from '../../../layouts/Legal.astro';
+import { LANGS, t, type Lang } from '../../../i18n';
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const p = t(lang).legal.privacy;
+---
+
+<Legal lang={lang} page="privacy" title={`${p.title[0].toUpperCase()}${p.title.slice(1)} · splitlab°`} description={p.description} heading={p.title} intro={p.intro}>
+  {
+    p.sections.map((s) => (
+      <section>
+        <h2>{s.h}</h2>
+        {s.p.map((x) => <p>{x}</p>)}
+      </section>
+    ))
+  }
+</Legal>

@@ -1,0 +1,82 @@
+---
+// GitHub Pages serves this for any unknown URL. It speaks the language of the path when it has one.
+import '../styles/base.css';
+import Wordmark from '../components/Wordmark.astro';
+import { DEFAULT_LANG, HTML_LANG, LANGS, pathFor, t } from '../i18n';
+const texts = Object.fromEntries(LANGS.map((l) => [l, { ...t(l).notFound, href: pathFor(l, 'home') }]));
+const d = t(DEFAULT_LANG).notFound;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 · splitlab°</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+  </head>
+  <body>
+    <main id="main" class="lost">
+      <Wordmark size="26px" tag="a" href="/" />
+      <p class="num" aria-hidden="true">404<i></i></p>
+      <h1 data-t="title">{d.title}</h1>
+      <p data-t="body">{d.body}</p>
+      <a class="home" data-t="home" href="/en/">{d.home}</a>
+    </main>
+    <script is:inline define:vars={{ texts, langs: HTML_LANG }}>
+      var seg = location.pathname.split('/')[1];
+      var x = texts[seg];
+      if (x) {
+        document.documentElement.lang = langs[seg];
+        document.querySelector('[data-t=title]').textContent = x.title;
+        document.querySelector('[data-t=body]').textContent = x.body;
+        var a = document.querySelector('[data-t=home]');
+        a.textContent = x.home;
+        a.href = x.href;
+      }
+    </script>
+  </body>
+</html>
+
+<style>
+  .lost {
+    min-height: 100svh;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 14px;
+    text-align: center;
+    padding: 24px;
+  }
+  .lost > :global(.wordmark) {
+    color: var(--text);
+    margin-bottom: 24px;
+  }
+  .num {
+    display: flex;
+    align-items: flex-start;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(90px, 20vw, 180px);
+    letter-spacing: -0.06em;
+    line-height: 0.9;
+  }
+  .num i {
+    width: 0.24em;
+    height: 0.24em;
+    margin: 0.06em 0 0 0.04em;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  h1 {
+    font-size: 30px;
+  }
+  p {
+    color: var(--text-muted);
+  }
+  .home {
+    margin-top: 12px;
+    font-weight: 600;
+  }
+</style>

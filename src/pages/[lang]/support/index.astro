@@ -1,0 +1,101 @@
+---
+import Legal from '../../../layouts/Legal.astro';
+import { LANGS, SITE, t, type Lang } from '../../../i18n';
+import { faqLd } from '../../../lib/seo';
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const s = t(lang).legal.support;
+---
+
+<Legal
+  lang={lang}
+  page="support"
+  title={`${s.title[0].toUpperCase()}${s.title.slice(1)} · splitlab°`}
+  description={s.description}
+  heading={s.title}
+  intro={s.intro}
+  jsonLd={[faqLd(s.faq, lang)]}
+>
+  <a class="mail" href={`mailto:${SITE.email}?subject=splitlab%C2%B0`}>
+    <span>{s.contact}</span>
+    <b>{SITE.email}</b>
+  </a>
+  <h2>{s.faqTitle}</h2>
+  <div class="faq">
+    {
+      s.faq.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))
+    }
+  </div>
+</Legal>
+
+<style>
+  .mail {
+    margin-top: 28px;
+    display: inline-grid;
+    gap: 2px;
+    padding: 18px 22px;
+    border-radius: var(--r-m);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 160ms var(--ease-out);
+  }
+  .mail:active {
+    transform: scale(0.98);
+  }
+  .mail span {
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .mail b {
+    color: var(--accent-ink);
+    font-size: 19px;
+  }
+  .faq {
+    display: grid;
+    border-top: 1px solid var(--hairline);
+  }
+  details {
+    border-bottom: 1px solid var(--hairline);
+  }
+  summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 18px 36px 18px 0;
+    font-weight: 600;
+    font-size: 18px;
+    position: relative;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary::after {
+    content: '';
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid var(--text-muted);
+    border-bottom: 2px solid var(--text-muted);
+    transform: translateY(-70%) rotate(45deg);
+    transition: transform 200ms var(--ease-out);
+  }
+  details[open] summary::after {
+    transform: translateY(-30%) rotate(-135deg);
+  }
+  details p {
+    padding: 0 0 20px;
+    max-width: 62ch;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    summary::after {
+      transition: none;
+    }
+  }
+</style>

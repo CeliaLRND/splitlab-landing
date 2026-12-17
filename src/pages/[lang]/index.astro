@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Landing from '../../components/Landing.astro';
+import { LANGS, t, type Lang } from '../../i18n';
+import { guidesFor } from '../../lib/guides';
+import { homeLd } from '../../lib/seo';
+
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const d = t(lang);
+const guides = (await guidesFor(lang)).map((g) => ({ id: g.id, title: g.entry.data.title, description: g.entry.data.description }));
+---
+
+<Base lang={lang} page="home" title={d.meta.title} description={d.meta.description} jsonLd={homeLd(Astro.site!, lang)}>
+  <Header lang={lang} page="home" />
+  <Landing lang={lang} guides={guides} />
+  <Footer lang={lang} page="home" />
+</Base>

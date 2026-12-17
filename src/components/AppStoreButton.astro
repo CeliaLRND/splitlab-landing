@@ -1,0 +1,117 @@
+---
+// The download button. Until launch it reads « coming soon » and still links to the listing (SITE.live in i18n).
+// TODO launch: swap for Apple's official "Download on the App Store" badge, per language.
+import { SITE, t, type Lang } from '../i18n';
+interface Props {
+  lang: Lang;
+  tone?: 'dark' | 'light' | 'accent';
+  size?: 's' | 'm' | 'l';
+}
+const { lang, tone = 'dark', size = 'm' } = Astro.props;
+const s = t(lang).store;
+---
+
+<a class:list={['store', tone, size]} href={SITE.appStoreUrl} rel="noopener">
+  <svg class="apple" viewBox="0 0 17 20" aria-hidden="true"
+    ><path
+      fill="currentColor"
+      d="M14.06 10.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66ZM11.8 3.87c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28Z"
+    ></path></svg
+  >
+  <span class="txt">
+    <small>{SITE.live ? s.live : s.soon}</small>
+    <span>{s.where}</span>
+  </span>
+</a>
+
+<style>
+  .store {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 20px 11px 16px;
+    border-radius: 14px;
+    text-decoration: none;
+    line-height: 1.05;
+    font-family: var(--body);
+    white-space: nowrap;
+    transition:
+      transform 160ms var(--ease-out),
+      background-color 200ms ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .store:active {
+    transform: scale(0.97);
+  }
+  .s {
+    padding: 7px 14px 7px 12px;
+    border-radius: 11px;
+    gap: 8px;
+  }
+  .l {
+    padding: 14px 26px 14px 20px;
+    border-radius: 16px;
+  }
+  .apple {
+    width: 20px;
+    height: 24px;
+  }
+  .s .apple {
+    width: 15px;
+    height: 18px;
+  }
+  .l .apple {
+    width: 24px;
+    height: 28px;
+  }
+  .txt {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    font-size: 19px;
+    letter-spacing: -0.01em;
+  }
+  .s .txt {
+    font-size: 15px;
+  }
+  .l .txt {
+    font-size: 22px;
+  }
+  small {
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0;
+    opacity: 0.82;
+  }
+  .s small {
+    font-size: 11px;
+  }
+  .dark {
+    background: #000;
+    color: #fff;
+  }
+  .light {
+    background: #fff;
+    color: #000;
+  }
+  .accent {
+    background: var(--accent);
+    color: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    .dark {
+      background: #fff;
+      color: #000;
+    }
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .dark:hover {
+      background: #1d1d1f;
+    }
+    @media (prefers-color-scheme: dark) {
+      .dark:hover {
+        background: #e9e9ee;
+      }
+    }
+  }
+</style>

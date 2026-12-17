@@ -1,0 +1,95 @@
+---
+import Wordmark from './Wordmark.astro';
+import { alternates, pathFor, LANG_NAME, HTML_LANG, SITE, t, type Lang, type PageKey } from '../i18n';
+interface Props {
+  lang: Lang;
+  page: PageKey;
+}
+const { lang, page } = Astro.props;
+const f = t(lang).footer;
+---
+
+<footer class="foot">
+  <div class="in">
+    <Wordmark size="20px" tag="a" href={pathFor(lang, 'home')} />
+    <nav aria-label={f.support}>
+      <a href={pathFor(lang, 'guides')}>{f.guides}</a>
+      <a href={pathFor(lang, 'support')}>{f.support}</a>
+      <a href={pathFor(lang, 'privacy')}>{f.privacy}</a>
+      <a href={pathFor(lang, 'terms')}>{f.terms}</a>
+    </nav>
+    <ul class="langs" aria-label={t(lang).nav.language}>
+      {
+        alternates(page).map((a) => (
+          <li>
+            <a href={a.href} hreflang={HTML_LANG[a.lang]} lang={HTML_LANG[a.lang]} aria-current={a.lang === lang ? 'true' : undefined}>
+              {LANG_NAME[a.lang]}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p>{f.by} · <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+  </div>
+</footer>
+
+<style>
+  .foot {
+    padding: 48px var(--gutter) calc(40px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--hairline);
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+  .in {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 20px 40px;
+  }
+  .in > :global(.wordmark) {
+    color: var(--text);
+  }
+  nav,
+  .langs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+  }
+  nav a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .langs {
+    grid-column: 1 / -1;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .langs a {
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+  .langs a[aria-current] {
+    color: var(--text);
+    font-weight: 600;
+  }
+  p {
+    grid-column: 1 / -1;
+  }
+  p a {
+    color: inherit;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    nav a:hover,
+    .langs a:hover {
+      text-decoration: underline;
+    }
+  }
+  @media (max-width: 640px) {
+    .in {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

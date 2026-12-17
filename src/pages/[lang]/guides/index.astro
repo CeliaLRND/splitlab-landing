@@ -1,0 +1,132 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import { LANGS, pathFor, t, type Lang } from '../../../i18n';
+import { guidesFor, minutes } from '../../../lib/guides';
+import { guideArt } from '../../../lib/guideArt';
+import { Picture } from 'astro:assets';
+import { breadcrumbLd } from '../../../lib/seo';
+
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const d = t(lang);
+const guides = await guidesFor(lang);
+const title = `${d.guidesIndex.title[0].toUpperCase()}${d.guidesIndex.title.slice(1)} · splitlab°`;
+const ld = [
+  breadcrumbLd(Astro.site!, [
+    { name: 'splitlab°', path: pathFor(lang, 'home') },
+    { name: d.nav.guides, path: pathFor(lang, 'guides') },
+  ]),
+];
+---
+
+<Base lang={lang} page="guides" title={title} description={d.guidesIndex.description} jsonLd={ld}>
+  <Header lang={lang} page="guides" />
+  <main id="main" class="index">
+    <h1>{d.guidesIndex.title}</h1>
+    <p class="lede">{d.guidesIndex.lede}</p>
+    <ul>
+      {
+        guides.map((g) => (
+          <li>
+            <a href={pathFor(lang, `guide:${g.id}`)}>
+              {(() => {
+                const a = guideArt(lang, g.id);
+                return a && <Picture src={a} alt="" class="thumb" widths={[400, 600, 800]} sizes="(max-width: 600px) 100vw, 320px" formats={['avif', 'webp']} />;
+              })()}
+              <div>
+                <h2>{g.entry.data.title}</h2>
+                <p>{g.entry.data.description}</p>
+                <span class="meta">
+                  {minutes(g.entry.body)} {d.guide.reading}
+                </span>
+              </div>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </main>
+  <Footer lang={lang} page="guides" />
+</Base>
+
+<style>
+  .index {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: clamp(40px, 8vh, 96px) var(--gutter) clamp(64px, 12vh, 140px);
+    display: grid;
+    gap: 20px;
+  }
+  h1 {
+    font-size: clamp(36px, 6vw, 64px);
+  }
+  .lede {
+    font-size: 20px;
+    color: var(--text-muted);
+    max-width: 44ch;
+  }
+  ul {
+    list-style: none;
+    margin: 20px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  a {
+    display: grid;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 28px;
+    align-items: center;
+    padding: 14px 28px 14px 14px;
+    border-radius: var(--r-l);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 200ms var(--ease-out);
+  }
+  .thumb {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--r-m);
+  }
+  a:active {
+    transform: scale(0.985);
+  }
+  h2 {
+    font-size: clamp(22px, 2.6vw, 28px);
+  }
+  a p {
+    margin-top: 8px;
+    line-height: 1.45;
+    color: var(--text-muted);
+  }
+  .meta {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--accent-ink);
+    font-weight: 600;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    a:hover h2 {
+      color: var(--accent-ink);
+    }
+  }
+  @media (max-width: 600px) {
+    a {
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding: 12px 12px 22px;
+    }
+    a > div {
+      padding: 0 8px;
+    }
+    a > div {
+      padding: 0 8px;
+    }
+  }
+</style>
