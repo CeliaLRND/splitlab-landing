@@ -1,8 +1,8 @@
 ---
-// Every page: title, description, canonical, hreflang for the five languages (+ x-default, English), Open Graph,
+// Every page: title, description, canonical, hreflang for the five languages (+ x-default), Open Graph,
 // JSON-LD, and the chibi element. `page` names the page, so alternates point at the same page in every language.
 import '../styles/base.css';
-import { HTML_LANG, OG_LOCALE, LANGS, alternates, pathFor, SITE, t, type Lang, type PageKey } from '../i18n';
+import { HTML_LANG, OG_LOCALE, LANGS, alternates, defaultPath, isLive, pathFor, SITE, t, type Lang, type PageKey } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -32,7 +32,7 @@ const og = abs(image ?? `/og/${lang}.png`);
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     {!noindex && alts.map((a) => <link rel="alternate" hreflang={HTML_LANG[a.lang]} href={abs(a.href)} />)}
-    {!noindex && <link rel="alternate" hreflang="x-default" href={abs(pathFor('en', page))} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={abs(defaultPath(page))} />}
     <meta name="theme-color" content={theme ?? '#f2f2f7'} media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content={theme ?? '#000000'} media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -41,7 +41,7 @@ const og = abs(image ?? `/og/${lang}.png`);
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin />
-    {SITE.live && <meta name="apple-itunes-app" content={`app-id=${SITE.appStoreId}`} />}
+    {isLive(lang) && <meta name="apple-itunes-app" content={`app-id=${SITE.appStoreId}`} />}
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="splitlab°" />

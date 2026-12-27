@@ -11,18 +11,22 @@ export const organization = (site: URL) => ({
   url: abs(site, '/'),
 });
 
+/** the site itself, the same on the bare domain and on every home: Google reads the site's name from it */
+export const websiteLd = (site: URL) => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': abs(site, '/#site'),
+  name: 'splitlab°',
+  alternateName: 'SplitLab',
+  url: abs(site, '/'),
+  inLanguage: Object.values(HTML_LANG),
+  publisher: { '@id': abs(site, '/#org') },
+});
+
 export function homeLd(site: URL, lang: Lang) {
   const d = t(lang);
   return [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      '@id': abs(site, '/#site'),
-      name: 'splitlab°',
-      url: abs(site, pathFor(lang, 'home')),
-      inLanguage: HTML_LANG[lang],
-      publisher: { '@id': abs(site, '/#org') },
-    },
+    websiteLd(site),
     { '@context': 'https://schema.org', ...organization(site) },
     {
       '@context': 'https://schema.org',
@@ -58,7 +62,7 @@ export const breadcrumbLd = (site: URL, items: { name: string; path: string }[])
 export const articleLd = (
   site: URL,
   lang: Lang,
-  a: { title: string; description: string; path: string; published: Date; updated: Date },
+  a: { title: string; description: string; path: string; image: string; published: Date; updated: Date },
 ) => ({
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -68,7 +72,7 @@ export const articleLd = (
   mainEntityOfPage: abs(site, a.path),
   datePublished: a.published.toISOString().slice(0, 10),
   dateModified: a.updated.toISOString().slice(0, 10),
-  image: abs(site, `/og/${lang}.png`),
+  image: abs(site, a.image),
   author: { '@id': abs(site, '/#org') },
   publisher: organization(site),
 });

@@ -27,7 +27,7 @@ const art = guideArt(lang, guide.id);
 const path = pathFor(lang, `guide:${guide.id}`);
 const date = new Intl.DateTimeFormat(HTML_LANG[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(data.updated);
 const ld = [
-  articleLd(Astro.site!, lang, { title: data.title, description: data.description, path, published: data.published, updated: data.updated }),
+  articleLd(Astro.site!, lang, { title: data.title, description: data.description, path, image: guideOg(lang, guide.id), published: data.published, updated: data.updated }),
   breadcrumbLd(Astro.site!, [
     { name: 'splitlab°', path: pathFor(lang, 'home') },
     { name: d.nav.guides, path: pathFor(lang, 'guides') },

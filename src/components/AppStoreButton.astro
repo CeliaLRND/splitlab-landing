@@ -1,7 +1,7 @@
 ---
-// The download button. Until launch it reads « coming soon » and still links to the listing (SITE.live in i18n).
+// The download button. It reads « coming soon » where the store does not list the app yet (SITE.soonIn in i18n).
 // TODO launch: swap for Apple's official "Download on the App Store" badge, per language.
-import { SITE, t, type Lang } from '../i18n';
+import { SITE, isLive, t, type Lang } from '../i18n';
 interface Props {
   lang: Lang;
   tone?: 'dark' | 'light' | 'accent';
@@ -19,7 +19,7 @@ const s = t(lang).store;
     ></path></svg
   >
   <span class="txt">
-    <small>{SITE.live ? s.live : s.soon}</small>
+    <small>{isLive(lang) ? s.live : s.soon}</small>
     <span>{s.where}</span>
   </span>
 </a>

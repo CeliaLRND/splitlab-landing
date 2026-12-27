@@ -2,7 +2,7 @@
 // middle split (legs to the sides), « latéral » the front split, as in the app.
 export const fr = {
   meta: {
-    title: 'splitlab° · le grand écart, mesuré au degré près',
+    title: 'App grand écart : mesure ton angle et progresse · splitlab°',
     description:
       'Mesure ton grand écart sur une photo, puis gagne des degrés avec des séances de 10 minutes guidées à la voix. Grand écart facial ou latéral, sans matériel. App iPhone.',
   },

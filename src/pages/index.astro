@@ -2,7 +2,11 @@
 // The bare domain: sends the visitor to their language (English otherwise). Without script, it is a language menu.
 import '../styles/base.css';
 import Wordmark from '../components/Wordmark.astro';
-import { HTML_LANG, LANGS, LANG_NAME, pathFor, t } from '../i18n';
+import { HTML_LANG, LANGS, LANG_NAME, alternates, pathFor, t } from '../i18n';
+import { organization, websiteLd } from '../lib/seo';
+const site = Astro.site!;
+const abs = (p: string) => new URL(p, site).href;
+const ld = [websiteLd(site), { '@context': 'https://schema.org', ...organization(site) }];
 ---
 
 <!doctype html>
@@ -10,9 +14,21 @@ import { HTML_LANG, LANGS, LANG_NAME, pathFor, t } from '../i18n';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>splitlab°</title>
+    <title>{t('en').meta.title}</title>
     <meta name="description" content={t('en').meta.description} />
-    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={abs('/')} />
+    {alternates('home').map((a) => <link rel="alternate" hreflang={HTML_LANG[a.lang]} href={abs(a.href)} />)}
+    <link rel="alternate" hreflang="x-default" href={abs('/')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="splitlab°" />
+    <meta property="og:title" content={t('en').meta.title} />
+    <meta property="og:description" content={t('en').meta.description} />
+    <meta property="og:url" content={abs('/')} />
+    <meta property="og:image" content={abs('/og/en.png')} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {ld.map((j) => <script is:inline type="application/ld+json" set:html={JSON.stringify(j)} />)}
     <link rel="icon" type="image/png" href="/favicon.png" />
     <script is:inline>
       (function () {

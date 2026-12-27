@@ -36,13 +36,19 @@ export const alternates = (key: PageKey) => LANGS.map((lang) => ({ lang, href: p
 
 export const isLang = (x: string | undefined): x is Lang => !!x && (LANGS as readonly string[]).includes(x);
 
+/** where search engines send a language we do not have: the home's is the bare domain, which picks the language */
+export const defaultPath = (key: PageKey) => (key === 'home' ? '/' : pathFor(DEFAULT_LANG, key));
+
 export const SITE = {
   name: 'splitlab°',
   publisher: 'hellocelia',
   email: 'contact@hellocelia.fr',
   appStoreId: '6830863629',
   appStoreUrl: 'https://apps.apple.com/app/id6830863629',
-  /** flip on launch day: the buttons say « download » instead of « coming soon », and Safari shows its app banner */
-  live: false,
+  /** languages whose main App Store does not list the app yet (fr, de and it stores: 404 on 2026-12-27). Their buttons
+   *  say « coming soon » and Safari shows no app banner; take a language out once its store has the app. */
+  soonIn: ['fr', 'de', 'it'] as readonly Lang[],
   updated: '2026-12-17',
 };
+
+export const isLive = (lang: Lang) => !SITE.soonIn.includes(lang);

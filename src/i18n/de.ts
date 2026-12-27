@@ -3,7 +3,7 @@ import type { fr } from './fr';
 // Deutsch. Wording follows the app (splits-tracker/src/i18n/de.json): du, kleingeschriebene Titel.
 export const de: typeof fr = {
   meta: {
-    title: 'splitlab° · dein Spagat, aufs Grad genau gemessen',
+    title: 'Spagat-App: miss deinen Winkel, hol dir mehr Grad · splitlab°',
     description:
       'Miss deinen Spagat mit einem Foto und hol dir mehr Grad mit 10-Minuten-Einheiten mit Sprachanleitung. Frontspagat oder Seitspagat, ohne Ausrüstung. iPhone-App.',
   },

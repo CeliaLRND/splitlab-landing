@@ -4,7 +4,7 @@ import type { fr } from './fr';
 // split is « spaccata frontale » and the front split « spaccata sagittale », as in the app.
 export const it: typeof fr = {
   meta: {
-    title: 'splitlab° · la tua spaccata, misurata al grado',
+    title: 'App per la spaccata: misura e guadagna gradi · splitlab°',
     description:
       'Misura la tua spaccata con una foto, poi guadagna gradi con sessioni di 10 minuti guidate dalla voce. Spaccata frontale o sagittale, senza attrezzi. App per iPhone.',
   },

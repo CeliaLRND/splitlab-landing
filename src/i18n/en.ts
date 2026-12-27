@@ -4,7 +4,7 @@ import type { fr } from './fr';
 // country's currency, and English readers are spread over many of them.
 export const en: typeof fr = {
   meta: {
-    title: 'splitlab° · your splits, measured to the degree',
+    title: 'Splits app: measure your angle, gain degrees · splitlab°',
     description:
       'Measure your splits from one photo, then gain degrees with 10-minute sessions guided by voice. Front or middle split, no equipment. iPhone app.',
   },

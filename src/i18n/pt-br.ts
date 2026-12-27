@@ -4,7 +4,7 @@ import type { fr } from './fr';
 // No prices: the App Store shows them in reais.
 export const ptBR: typeof fr = {
   meta: {
-    title: 'splitlab° · seu espacate, medido grau a grau',
+    title: 'App de espacate: meça seu ângulo e ganhe graus · splitlab°',
     description:
       'Meça seu espacate com uma foto e ganhe graus com sessões de 10 minutos guiadas por voz. Espacate lateral ou frontal, sem equipamento. App para iPhone.',
   },
