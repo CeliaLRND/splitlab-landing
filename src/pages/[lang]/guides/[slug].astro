@@ -145,6 +145,32 @@ const ld = [
   .prose :global(li::marker) {
     color: var(--accent);
   }
+  /* an exercise's figure: the drawing on its own light tile, in both themes */
+  .prose :global(img) {
+    width: min(100%, 440px);
+    height: auto;
+    border-radius: var(--r-l);
+  }
+  /* wide tables scroll inside themselves on a phone */
+  .prose :global(table) {
+    display: block;
+    overflow-x: auto;
+    margin: 0 0 20px;
+    border-collapse: collapse;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .prose :global(th),
+  .prose :global(td) {
+    min-width: 78px;
+    padding: 12px 12px 12px 0;
+    border-bottom: 1px solid var(--hairline);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose :global(td:first-child) {
+    font-weight: 600;
+  }
   .prose :global(strong) {
     font-weight: 650;
   }

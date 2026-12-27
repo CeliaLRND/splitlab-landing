@@ -3,7 +3,7 @@ title: mesurer son grand écart en degrés
 seoTitle: Mesurer son grand écart · l’angle en degrés, sur une photo
 description: Pourquoi mesurer ton grand écart en degrés plutôt qu’en centimètres, comment prendre une photo fiable, et comment lire l’angle.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 « Encore quinze centimètres » est la mesure que tout le monde utilise, et c’est la moins fiable. Un angle en degrés te dit bien plus clairement où tu en es.
@@ -37,4 +37,4 @@ Même comme ça, deux photos de la même position ne donnent jamais tout à fait
 
 ## et ensuite ?
 
-Une fois que tu connais ton angle, tu sais d’où tu pars. Fais des séances courtes et régulières avec la méthode contracter-relâcher, et reprends une photo chaque semaine pour suivre les degrés.
+Une fois que tu connais ton angle, tu sais d’où tu pars. Fais des séances courtes et régulières avec [la méthode pour faire le grand écart](/fr/guides/comment-faire-le-grand-ecart/), et reprends une photo chaque semaine pour suivre les degrés.

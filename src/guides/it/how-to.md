@@ -1,18 +1,25 @@
 ---
 title: come fare la spaccata
-seoTitle: Come fare la spaccata (frontale o sagittale) · metodo ed esercizi
-description: Spaccata frontale o sagittale, cosa ti blocca davvero, il metodo contrarre-rilasciare e gli esercizi che ti fanno avanzare, senza farti male.
+seoTitle: 'Come fare la spaccata: il metodo per iniziare'
+description: Scegli tra frontale e sagittale, poi fai progressi con il metodo contrarre-rilasciare, senza farti male.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 Per fare la spaccata non serve essere nati flessibili. Con un metodo sensato e un allenamento regolare ci arriva quasi chiunque, purché si dia il tempo necessario. Ecco cosa funziona e cosa ti fa solo perdere tempo.
 
 ## frontale o sagittale?
 
-Nella spaccata sagittale una gamba va avanti e l’altra indietro, con il bacino rivolto in avanti. Nella spaccata frontale apri le gambe ai lati, con il busto rivolto in avanti.
+|  | Sagittale | Frontale |
+| --- | --- | --- |
+| Posizione | Una gamba avanti, l’altra indietro | Una gamba per lato |
+| Dove tira | Dietro la coscia davanti, davanti all’anca dietro | All’interno delle cosce |
+| Cosa può limitarti | Una delle due gambe, spesso più rigida | La forma delle anche |
+| Sceglila se | Stai iniziando e non sai decidere | Ti serve per lo sport o la danza |
 
 A molte persone la sagittale riesce prima. La frontale dipende di più dalla forma delle anche, tanto che alcuni non arriveranno mai a 180° per quanto si impegnino. All’inizio scegline una sola, perché lavorando su entrambe insieme disperdi le energie.
+
+Quando hai scelto, passa agli [esercizi per la spaccata sagittale](/it/guides/spaccata-sagittale/) o agli [esercizi per la spaccata frontale](/it/guides/spaccata-frontale/).
 
 ## cosa ti blocca davvero
 
@@ -22,7 +29,7 @@ Si pensa spesso a un muscolo «troppo corto». In genere, però, è il sistema n
 
 ## il metodo: contrarre, poi rilasciare
 
-Se tieni una posizione aspettando che ceda, prima o poi cede, ma ci vuole tempo. Si va più veloci contraendo il muscolo allungato e poi rilasciandolo.
+Contrai il muscolo allungato, poi lo rilasci per scendere un po’ di più. In una [revisione di 77 studi](https://pubmed.ncbi.nlm.nih.gov/37301370/), questo tipo di stretching e le posizioni mantenute fanno guadagnare più ampiezza dei rimbalzi. Funzionano quindi entrambi, e l’app usa il primo.
 
 1. Mettiti in posizione finché senti una tensione netta ma sopportabile.
 2. Spingi nel pavimento a metà forza per 5 o 6 secondi, senza muoverti.
@@ -57,4 +64,4 @@ Dieci minuti cinque volte a settimana valgono più di un’ora la domenica. Comi
 
 ## quanto tempo ci vuole?
 
-Dipende da dove parti, dall’età, dallo sport che fai e da quanto sei costante. Ragiona in settimane e mesi più che in giorni. Per capire a che punto sei, misura il tuo angolo una volta a settimana, a freddo, e guarda la tendenza. Se i gradi salgono, il metodo funziona per te.
+Dipende da dove parti, dall’età, dallo sport che fai e da quanto sei costante. Ragiona in settimane e mesi più che in giorni: la guida su [quanto tempo ci vuole per fare la spaccata](/it/guides/quanto-tempo-per-la-spaccata/) ti aiuta a calcolare i tuoi tempi. Per capire a che punto sei, misura il tuo angolo una volta a settimana, a freddo, e guarda la tendenza. Se i gradi salgono, il metodo funziona per te.

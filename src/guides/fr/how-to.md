@@ -1,18 +1,25 @@
 ---
 title: comment faire le grand écart
-seoTitle: Comment faire le grand écart (facial ou latéral) · méthode et postures
-description: Facial ou latéral, ce qui bloque vraiment, la méthode contracter-relâcher et les postures qui font avancer, sans te faire mal.
+seoTitle: 'Comment faire le grand écart : la méthode pour débuter'
+description: Choisis entre facial et latéral, puis progresse avec la méthode contracter-relâcher, sans te faire mal.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 Pas besoin d’être né souple pour faire le grand écart. Avec une bonne méthode et des séances régulières, la plupart des gens progressent, à condition d’accepter que ça prenne du temps. Voici ce qui marche, et ce qui en fait perdre.
 
 ## facial ou latéral ?
 
-Dans le grand écart latéral, une jambe est devant, l’autre derrière, et les hanches restent face à l’avant. Dans le grand écart facial, tu as une jambe de chaque côté et le buste face à l’avant.
+| | Latéral | Facial |
+| --- | --- | --- |
+| Position | Une jambe devant, l’autre derrière | Une jambe de chaque côté |
+| Ça tire surtout | Derrière la cuisse avant, devant la hanche arrière | À l’intérieur des cuisses |
+| Ce qui peut limiter | Une des deux jambes, souvent plus raide | La forme des hanches |
+| À choisir si | Tu débutes et tu hésites | Tu en as besoin pour ton sport ou ta danse |
 
 Le latéral vient plus vite chez beaucoup de gens. Le facial dépend davantage de la forme de tes hanches, si bien que certains n’atteindront jamais 180°, même en travaillant beaucoup. Pour commencer, choisis-en un seul. À travailler les deux en même temps, tu disperses tes efforts.
+
+Une fois ton choix fait, passe aux [exercices de grand écart latéral](/fr/guides/grand-ecart-lateral/) ou aux [exercices de grand écart facial](/fr/guides/grand-ecart-facial/).
 
 ## ce qui bloque vraiment
 
@@ -22,7 +29,7 @@ On imagine souvent un muscle « trop court ». En général, c’est plutôt ton
 
 ## la méthode : contracter, puis relâcher
 
-Tenir une posture en attendant que ça lâche finit par marcher, mais lentement. On va plus vite en contractant le muscle étiré, puis en le relâchant.
+Tu contractes le muscle étiré, puis tu le relâches pour descendre un peu plus. Dans une [synthèse de 77 études](https://pubmed.ncbi.nlm.nih.gov/37301370/), ce type d’étirement et les postures tenues font gagner plus d’amplitude que les étirements avec élan. Les deux marchent donc. C’est la première que l’app utilise.
 
 1. Installe-toi dans la posture, jusqu’à une tension nette mais supportable.
 2. Pousse dans le sol à mi-force pendant 5 à 6 secondes, sans bouger.
@@ -57,4 +64,4 @@ Dix minutes cinq fois par semaine font plus qu’une heure le dimanche. Commence
 
 ## combien de temps ?
 
-Ça dépend de ton point de départ, de ton âge, du sport que tu pratiques et de ta régularité. Compte en semaines et en mois plutôt qu’en jours. Pour savoir où tu en es, mesure ton angle une fois par semaine, à froid, et regarde la tendance. Si les degrés montent, la méthode marche pour toi.
+Ça dépend de ton point de départ, de ton âge, du sport que tu pratiques et de ta régularité. Compte en semaines et en mois plutôt qu’en jours : le guide [combien de temps pour faire le grand écart](/fr/guides/combien-de-temps-grand-ecart/) t’aide à calculer ton délai. Pour savoir où tu en es, mesure ton angle une fois par semaine, à froid, et regarde la tendance. Si les degrés montent, la méthode marche pour toi.

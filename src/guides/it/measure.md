@@ -3,7 +3,7 @@ title: misurare la spaccata in gradi
 seoTitle: Misurare la spaccata · il tuo angolo in gradi, con una foto
 description: Perché misurare la spaccata in gradi e non in centimetri, come scattare una foto affidabile e come leggere l’angolo.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 «Mancano ancora quindici centimetri» è il modo in cui quasi tutti misurano la spaccata, ed è anche il meno affidabile. Un angolo in gradi ti dice con molta più chiarezza a che punto sei.
@@ -37,4 +37,4 @@ Anche così, due foto della stessa posizione non danno mai esattamente lo stesso
 
 ## e poi?
 
-Quando conosci il tuo angolo, sai da dove parti. Allenati con sessioni brevi e regolari usando il metodo contrarre-rilasciare, e scatta una nuova foto ogni settimana per vedere i gradi salire.
+Quando conosci il tuo angolo, sai da dove parti. Allenati con sessioni brevi e regolari seguendo [il metodo per fare la spaccata](/it/guides/come-fare-la-spaccata/), e scatta una nuova foto ogni settimana per vedere i gradi salire.

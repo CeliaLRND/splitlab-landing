@@ -3,14 +3,14 @@ title: the splits in 30 days, is it possible?
 seoTitle: Splits in 30 days · what’s realistic, and a 4-week plan
 description: What 30 days can really change, a 4-week plan at 10 minutes a day, and the mistakes that waste your time.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 “The splits in 30 days” turns up everywhere. Whether you can do it depends mostly on where you’re starting from.
 
 ## what’s realistic
 
-If you’re a few centimetres from the floor, 30 days of regular work may be enough. If you’re further away, you’ll gain degrees in a month, often a good number of them, but you’ll rarely get all the way to 180°, and that’s normal.
+If you’re a few centimetres from the floor, 30 days of regular work may be enough. If you’re further away, you’ll gain degrees in a month, often a good number of them, but you’ll rarely get all the way to 180°, and that’s normal. You can [estimate your timeline from your angle](/en/guides/how-long-to-do-the-splits/).
 
 In the first weeks, most of your progress comes from your nervous system slowly accepting that you can go further. Deeper changes in muscles and other tissues take months. A month of steady work still moves you forward, and it builds the habit you’ll need afterwards.
 
@@ -31,7 +31,7 @@ Do five ten-minute sessions a week, with no equipment. Your two rest days don’
 
 ## measure before you start
 
-Take a photo of your split on day 1, then once a week, cold and before your session, in the same conditions each time. Without those photos it’s hard to tell whether you’re moving forward, especially as a warm day right after a session always feels like a big leap.
+Start by [measuring your splits in a photo](/en/guides/measure-your-splits/) on day 1, then do it once a week, cold and before your session, in the same conditions each time. Without those photos it’s hard to tell whether you’re moving forward, especially as a warm day right after a session always feels like a big leap.
 
 Two photos can differ by about 2° even when nothing has changed, so look at the trend over several weeks.
 

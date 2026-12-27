@@ -3,14 +3,14 @@ title: la spaccata in 30 giorni, è possibile?
 seoTitle: Spaccata in 30 giorni · cosa è realistico, e un piano di 4 settimane
 description: Cosa possono cambiare davvero 30 giorni, un piano di 4 settimane da 10 minuti al giorno e gli errori che fanno perdere tempo.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 «La spaccata in 30 giorni» si legge ovunque. Se sia possibile anche per te dipende soprattutto da dove parti.
 
 ## cosa è realistico
 
-Se sei a pochi centimetri da terra, 30 giorni di lavoro costante possono bastare. Se parti da più lontano, in un mese guadagnerai gradi, spesso parecchi, ma difficilmente arriverai a 180°, ed è normale.
+Se sei a pochi centimetri da terra, 30 giorni di lavoro costante possono bastare. Se parti da più lontano, in un mese guadagnerai gradi, spesso parecchi, ma difficilmente arriverai a 180°, ed è normale. Puoi [stimare i tuoi tempi partendo dal tuo angolo](/it/guides/quanto-tempo-per-la-spaccata/).
 
 Nelle prime settimane quasi tutti i progressi vengono dal sistema nervoso, che a poco a poco accetta di andare più in là. I cambiamenti più profondi, nei muscoli e nei tessuti, richiedono mesi. Un mese di lavoro serio ti fa comunque avanzare, e alla fine allungarti è diventata un’abitudine.
 
@@ -31,7 +31,7 @@ Cinque sessioni a settimana da dieci minuti, senza attrezzi. I due giorni di rip
 
 ## misurati prima di iniziare
 
-Scatta una foto della tua spaccata il primo giorno, poi una volta a settimana, a freddo, prima della sessione e sempre nelle stesse condizioni. Senza foto è difficile capire se stai avanzando, anche perché un giorno in cui sei caldo dopo l’allenamento sembra sempre un grande salto.
+Inizia a [misurare la tua spaccata su una foto](/it/guides/misurare-la-spaccata/) il primo giorno, poi rifallo una volta a settimana, a freddo, prima della sessione e sempre nelle stesse condizioni. Senza foto è difficile capire se stai avanzando, anche perché un giorno in cui sei caldo dopo l’allenamento sembra sempre un grande salto.
 
 Anche se non è cambiato nulla, due foto possono differire di circa 2°. Guarda quindi la tendenza su più settimane.
 

@@ -1,18 +1,25 @@
 ---
 title: como fazer espacate
-seoTitle: Como fazer espacate (frontal ou lateral) · método e exercícios
-description: Espacate frontal ou lateral, o que trava de verdade, o método contrair-relaxar e os exercícios que fazem você avançar, sem se machucar.
+seoTitle: 'Como fazer espacate: o método para começar'
+description: Escolha entre frontal e lateral e avance com o método contrair-relaxar, sem se machucar.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 Ninguém precisa ter nascido flexível para fazer espacate. Com um método bem pensado e treino regular, quase todo mundo chega lá, desde que dê tempo ao corpo. Veja o que funciona e o que só faz você perder tempo.
 
 ## frontal ou lateral?
 
-No espacate frontal, uma perna vai para a frente e a outra para trás, com o quadril voltado para a frente. No espacate lateral, você abre uma perna para cada lado, com o tronco voltado para a frente.
+|  | Frontal | Lateral |
+| --- | --- | --- |
+| Posição | Uma perna na frente, a outra atrás | Uma perna de cada lado |
+| Onde puxa | Atrás da coxa da frente, na frente do quadril de trás | Na parte interna das coxas |
+| O que pode limitar | Uma das pernas, muitas vezes mais rígida | O formato do quadril |
+| Escolha se | Você está começando e tem dúvida | Você precisa dele no esporte ou na dança |
 
 Para a maioria das pessoas, o frontal sai antes. O lateral depende mais do formato do quadril, e por isso tem gente que nunca vai chegar a 180°, por mais que treine. Escolha um para começar. Se treinar os dois ao mesmo tempo, você divide o esforço.
+
+Depois de escolher, siga para os [exercícios de espacate frontal](/pt-br/guides/espacate-frontal/) ou os [exercícios de espacate lateral](/pt-br/guides/espacate-lateral/).
 
 ## o que trava de verdade
 
@@ -22,7 +29,7 @@ Muita gente culpa um músculo “curto demais”. Na maioria das vezes, quem seg
 
 ## o método: contrair, depois relaxar
 
-Se você fica parado na posição esperando ceder, uma hora cede, mas demora. Dá para ir mais rápido contraindo o músculo alongado e depois soltando.
+Você contrai o músculo alongado e depois solta para descer um pouco mais. Em uma [revisão de 77 estudos](https://pubmed.ncbi.nlm.nih.gov/37301370/), esse tipo de alongamento e as posições mantidas ganharam mais amplitude que os alongamentos com balanço. Os dois funcionam, e o app usa o primeiro.
 
 1. Entre na posição até sentir uma tensão clara, mas suportável.
 2. Empurre o chão com metade da força por 5 a 6 segundos, sem se mexer.
@@ -57,4 +64,4 @@ Dez minutos cinco vezes por semana rendem mais do que uma hora no domingo. Comec
 
 ## quanto tempo leva?
 
-Depende de onde você começa, da sua idade, do esporte que pratica e da sua regularidade. Pense em semanas e meses, não em dias. Para saber como está indo, meça seu ângulo uma vez por semana, a frio, e acompanhe a tendência. Se os graus estão subindo, o método está funcionando para você.
+Depende de onde você começa, da sua idade, do esporte que pratica e da sua regularidade. Pense em semanas e meses, não em dias: o guia sobre [quanto tempo leva para fazer espacate](/pt-br/guides/quanto-tempo-espacate/) ajuda a calcular o seu prazo. Para saber como está indo, meça seu ângulo uma vez por semana, a frio, e acompanhe a tendência. Se os graus estão subindo, o método está funcionando para você.

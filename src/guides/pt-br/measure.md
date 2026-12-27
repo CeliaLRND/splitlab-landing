@@ -3,7 +3,7 @@ title: medir o espacate em graus
 seoTitle: Medir o espacate · seu ângulo em graus, com uma foto
 description: Por que medir o espacate em graus e não em centímetros, como tirar uma foto confiável e como ler o ângulo.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 “Ainda faltam quinze centímetros” é como quase todo mundo mede o espacate, e é a forma menos confiável. Um ângulo em graus mostra com muito mais clareza onde você está.
@@ -37,4 +37,4 @@ Mesmo assim, duas fotos da mesma posição nunca dão exatamente o mesmo ângulo
 
 ## e depois?
 
-Com o ângulo em mãos, você sabe de onde está partindo. Faça sessões curtas e regulares com o método contrair-relaxar e tire uma foto nova a cada semana para ver os graus subirem.
+Com o ângulo em mãos, você sabe de onde está partindo. Faça sessões curtas e regulares com [o método para fazer espacate](/pt-br/guides/como-fazer-espacate/) e tire uma foto nova a cada semana para ver os graus subirem.

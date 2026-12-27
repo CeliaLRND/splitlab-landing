@@ -3,14 +3,14 @@ title: le grand écart en 30 jours, c’est possible ?
 seoTitle: Grand écart en 30 jours · ce qui est réaliste, et un plan sur 4 semaines
 description: Ce que 30 jours peuvent vraiment changer, un plan de 4 semaines à 10 minutes par jour, et les erreurs qui font perdre du temps.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 On voit « le grand écart en 30 jours » partout. Que ce soit possible pour toi dépend surtout de ton point de départ.
 
 ## ce qui est réaliste
 
-Si tu es à quelques centimètres du sol, 30 jours de travail régulier peuvent suffire. Si tu pars de plus loin, tu gagneras des degrés en un mois, souvent beaucoup, mais tu atteindras rarement les 180°, et c’est normal.
+Si tu es à quelques centimètres du sol, 30 jours de travail régulier peuvent suffire. Si tu pars de plus loin, tu gagneras des degrés en un mois, souvent beaucoup, mais tu atteindras rarement les 180°, et c’est normal. Tu peux [estimer ton délai à partir de ton angle](/fr/guides/combien-de-temps-grand-ecart/).
 
 Les premières semaines, l’essentiel du progrès vient de ton système nerveux, qui accepte peu à peu d’aller plus loin. Les changements plus profonds, dans les muscles et les tissus, prennent des mois. Un mois sérieux te fait quand même avancer, et il installe l’habitude dont tu auras besoin pour la suite.
 
@@ -31,7 +31,7 @@ Cinq séances de dix minutes par semaine, sans matériel. Les deux jours de repo
 
 ## mesure avant de commencer
 
-Prends une photo de ton grand écart le premier jour, puis une fois par semaine, à froid, avant la séance et dans les mêmes conditions. Sans ça, difficile de savoir si tu avances, d’autant qu’un jour où tu as chaud après une séance donne toujours l’impression d’un grand bond.
+Commence par [mesurer ton grand écart sur une photo](/fr/guides/mesurer-son-grand-ecart/) le premier jour, puis une fois par semaine, à froid, avant la séance et dans les mêmes conditions. Sans ça, difficile de savoir si tu avances, d’autant qu’un jour où tu as chaud après une séance donne toujours l’impression d’un grand bond.
 
 Même sans rien changer, deux photos peuvent varier d’environ 2°. Regarde plutôt la tendance sur plusieurs semaines.
 

@@ -3,7 +3,7 @@ title: measuring your splits in degrees
 seoTitle: Measure your splits · your angle in degrees, from one photo
 description: Why measure your splits in degrees rather than inches, how to take a reliable photo, and how to read the angle.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 “Still six inches to go” is how most people measure their splits, and it’s the least reliable way. An angle in degrees gives you a much clearer picture of where you are.
@@ -37,4 +37,4 @@ Even then, two photos of the same position never give exactly the same angle, so
 
 ## and then?
 
-Once you know your angle, you know your starting point. Keep your sessions short and regular, use the contract-relax method, and take a new photo every week to watch the degrees go up.
+Once you know your angle, you know your starting point. Keep your sessions short and regular, follow [the method for doing the splits](/en/guides/how-to-do-the-splits/), and take a new photo every week to watch the degrees go up.

@@ -3,14 +3,14 @@ title: espacate em 30 dias, é possível?
 seoTitle: Espacate em 30 dias · o que é realista, e um plano de 4 semanas
 description: O que 30 dias podem mudar de verdade, um plano de 4 semanas com 10 minutos por dia e os erros que fazem perder tempo.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 “Espacate em 30 dias” aparece em todo lugar. Se dá para você, depende principalmente de onde você está começando.
 
 ## o que é realista
 
-Se faltam poucos centímetros até o chão, 30 dias de treino regular podem bastar. Se você começa mais longe, vai ganhar graus em um mês, muitas vezes bastante, mas dificilmente vai chegar aos 180°, e isso é normal.
+Se faltam poucos centímetros até o chão, 30 dias de treino regular podem bastar. Se você começa mais longe, vai ganhar graus em um mês, muitas vezes bastante, mas dificilmente vai chegar aos 180°, e isso é normal. Dá para [estimar seu prazo a partir do seu ângulo](/pt-br/guides/quanto-tempo-espacate/).
 
 Nas primeiras semanas, quase todo o progresso vem do sistema nervoso, que aos poucos aceita ir mais longe. As mudanças mais profundas, nos músculos e tecidos, levam meses. Mesmo assim, um mês de treino sério faz você avançar, e no fim alongar já virou hábito.
 
@@ -31,7 +31,7 @@ Cinco sessões de dez minutos por semana, sem equipamento. Os dois dias de desca
 
 ## meça antes de começar
 
-Tire uma foto do seu espacate no primeiro dia e depois uma vez por semana, a frio, antes da sessão e sempre nas mesmas condições. Sem isso fica difícil saber se você está avançando, ainda mais porque um dia em que você está aquecido logo depois do treino sempre parece um grande salto.
+Comece por [medir seu espacate em uma foto](/pt-br/guides/medir-o-espacate/) no primeiro dia e repita uma vez por semana, a frio, antes da sessão e sempre nas mesmas condições. Sem isso fica difícil saber se você está avançando, ainda mais porque um dia em que você está aquecido logo depois do treino sempre parece um grande salto.
 
 Mesmo sem mudar nada, duas fotos podem variar cerca de 2°. Por isso, olhe a tendência ao longo de várias semanas.
 

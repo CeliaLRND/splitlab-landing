@@ -3,14 +3,14 @@ title: Spagat in 30 Tagen, geht das?
 seoTitle: Spagat in 30 Tagen · was realistisch ist, mit 4-Wochen-Plan
 description: Was 30 Tage wirklich verändern können, ein 4-Wochen-Plan mit 10 Minuten am Tag und die Fehler, die Zeit kosten.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 „Spagat in 30 Tagen“ liest man überall. Ob das bei dir klappt, hängt vor allem davon ab, wo du anfängst.
 
 ## was realistisch ist
 
-Fehlen dir nur noch ein paar Zentimeter bis zum Boden, können 30 Tage regelmäßiges Training reichen. Startest du von weiter weg, gewinnst du in einem Monat zwar Grad, oft sogar deutlich, die vollen 180° erreichst du aber selten. Das ist ganz normal.
+Fehlen dir nur noch ein paar Zentimeter bis zum Boden, können 30 Tage regelmäßiges Training reichen. Startest du von weiter weg, gewinnst du in einem Monat zwar Grad, oft sogar deutlich, die vollen 180° erreichst du aber selten. Das ist ganz normal. Du kannst [deine Dauer anhand deines Winkels schätzen](/de/guides/wie-lange-dauert-spagat/).
 
 In den ersten Wochen kommt der Fortschritt vor allem von deinem Nervensystem, das nach und nach mehr zulässt. Tiefere Veränderungen in Muskeln und Gewebe brauchen Monate. Ein Monat konsequentes Training bringt dich trotzdem weiter, und danach ist das Dehnen schon eine Gewohnheit.
 
@@ -31,7 +31,7 @@ Fünf Einheiten pro Woche, je zehn Minuten, ohne Ausrüstung. Die zwei Ruhetage 
 
 ## miss, bevor du anfängst
 
-Mach an Tag 1 ein Foto von deinem Spagat und danach einmal pro Woche, ohne Aufwärmen, vor der Einheit und unter denselben Bedingungen. Sonst weißt du kaum, ob du vorankommst, zumal sich ein warmer Tag direkt nach dem Training immer wie ein großer Sprung anfühlt.
+An Tag 1 kannst du [deinen Spagat auf einem Foto messen](/de/guides/spagat-messen/). Wiederhole das einmal pro Woche, ohne Aufwärmen, vor der Einheit und unter denselben Bedingungen. Sonst weißt du kaum, ob du vorankommst, zumal sich ein warmer Tag direkt nach dem Training immer wie ein großer Sprung anfühlt.
 
 Auch wenn sich nichts geändert hat, können zwei Fotos um etwa 2° voneinander abweichen. Achte deshalb auf den Trend über mehrere Wochen.
 

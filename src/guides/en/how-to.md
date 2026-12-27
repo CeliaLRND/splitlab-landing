@@ -1,18 +1,25 @@
 ---
 title: how to do the splits
-seoTitle: How to do the splits (front or middle) · method and stretches
-description: Front or middle split, what really holds you back, the contract-relax method and the stretches that get you closer, without hurting yourself.
+seoTitle: 'How to do the splits: a method for beginners'
+description: Choose between front and middle splits, then make progress with the contract-relax method, without hurting yourself.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 You don’t have to be born flexible to do the splits. Most people get there with a sensible method and regular practice, as long as they give it time. Here is what works, and what wastes your time.
 
 ## front or middle split?
 
-In a front split, one leg goes forward, the other back, and your hips face forward. In a middle split, you have one leg out to each side and your chest faces forward.
+|  | Front split | Middle split |
+| --- | --- | --- |
+| Position | One leg forward, the other back | One leg out to each side |
+| Where it pulls | Back of the front thigh, front of the back hip | Inner thighs |
+| What can limit you | One of your legs, often stiffer | The shape of your hips |
+| Choose it if | You’re starting out and can’t decide | You need it for your sport or dance |
 
 Most people get the front split sooner. The middle split depends more on the shape of your hips, so some people will never reach 180° however hard they work. Pick one to start with. If you train both at once, you spread your effort thin.
+
+Once you’ve chosen, go to the [front split stretches](/en/guides/front-splits/) or the [middle split stretches](/en/guides/middle-splits/).
 
 ## what really holds you back
 
@@ -22,7 +29,7 @@ People tend to blame a muscle that is “too short”. More often, your nervous 
 
 ## the method: contract, then relax
 
-If you hold a stretch and wait for it to give, it will, slowly. You’ll get further by tensing the stretched muscle and then letting it go.
+You tense the stretched muscle, then release it to sink a little further. In a [review of 77 studies](https://pubmed.ncbi.nlm.nih.gov/37301370/), this kind of stretching and held stretches both gained more range than bouncing. So both work, and the app uses the first.
 
 1. Settle into the stretch until you feel a clear but bearable tension.
 2. Push into the floor at half strength for 5 to 6 seconds, without moving.
@@ -57,4 +64,4 @@ Ten minutes five times a week does more than an hour on Sunday. Always start wit
 
 ## how long does it take?
 
-That depends on where you start, your age, the sport you do and how regularly you train. Think in weeks and months rather than days. To see how you’re doing, measure your angle once a week while you’re cold and watch the trend. If the degrees keep going up, the method is working for you.
+That depends on where you start, your age, the sport you do and how regularly you train. Think in weeks and months rather than days: the guide on [how long it takes to do the splits](/en/guides/how-long-to-do-the-splits/) helps you work out your own timeline. To see how you’re doing, measure your angle once a week while you’re cold and watch the trend. If the degrees keep going up, the method is working for you.

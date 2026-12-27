@@ -3,9 +3,13 @@
 //   how-to       the three moves the guide teaches, next to a session in progress
 //   thirty-days  the four weeks of the plan, next to the home screen and its progress curve
 //   measure      the measured photo, next to the app's measure screen
+//   duration     the months it takes for 10, 30 and 50 missing degrees, next to the home screen
+//   middle       three of the middle split's stretches, next to a session in progress
+//   front        three of the front split's stretches, next to a session in progress
 // Writes src/assets/guides/<lang>/<id>.jpg (1600 × 840, shown on the site) and public/og/guides/<lang>-<id>.jpg
-// (1200 × 630, the share image). Run: node scripts/guide-art.mjs
+// (1200 × 630, the share image). Run: node scripts/guide-art.mjs [id…]
 import { createCanvas, GlobalFonts, loadImage, Path2D } from '@napi-rs/canvas';
+import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 globalThis.Path2D = Path2D;
@@ -41,7 +45,9 @@ const SUPPORTED = { fr: 'Grand écart avec appuis', en: 'Supported split', de: '
 
 const photo = await loadImage(here('../src/assets/split.jpg'));
 const clips = {};
-const clip = async (name) => (clips[name] ??= parseMotion(new Uint8Array(await readFile(here(`../public/motion/${name}.bin`)))));
+// the clips the site animates, then those only drawn as stills
+const clipFile = (name) => [`../public/motion/${name}.bin`, `./motion/${name}.bin`].map(here).find((f) => existsSync(f));
+const clip = async (name) => (clips[name] ??= parseMotion(new Uint8Array(await readFile(clipFile(name)))));
 const screen = (lang, name) => loadImage(here(`../src/assets/screens/${lang}/${name}.png`));
 
 const rr = (ctx, x, y, w, h, r) => {
@@ -234,6 +240,56 @@ function weeks(ctx, d, x, y, w) {
   ctx.textAlign = 'left';
 }
 
+// the duration guide's middle column: 6° gained a month
+const PACE = {
+  fr: ['6° par mois', 'mois'],
+  en: ['6° a month', 'months'],
+  de: ['6° im Monat', 'Monate'],
+  it: ['6° al mese', 'mesi'],
+  'pt-br': ['6° por mês', 'meses'],
+};
+
+/** the missing degrees and the months they take at one steady pace, as bars */
+function timeline(ctx, lang, x, y, w) {
+  const [pace, unit] = PACE[lang];
+  ctx.save();
+  ctx.shadowColor = 'rgba(0,0,0,.06)';
+  ctx.shadowBlur = 24;
+  ctx.shadowOffsetY = 8;
+  ctx.fillStyle = SURFACE;
+  rr(ctx, x, y, w, 520, 36);
+  ctx.fill();
+  ctx.restore();
+  ctx.fillStyle = MUTED;
+  ctx.font = `600 28px ${SANS}`;
+  ctx.fillText(pace, x + 56, y + 76);
+  [
+    [10, 10 / 6, '2'],
+    [30, 5, '5'],
+    [50, 50 / 6, '8-9'],
+  ].forEach(([deg, months, label], i) => {
+    const by = y + 124 + i * 122,
+      full = w - 460,
+      bw = (full * months) / (50 / 6);
+    ctx.fillStyle = '#000';
+    ctx.font = '800 52px Unbounded';
+    ctx.fillText(`${deg}°`, x + 56, by + 62);
+    ctx.fillStyle = ACCENT;
+    rr(ctx, x + 230, by + 8, bw, 72, 24);
+    ctx.fill();
+    ctx.fillStyle = '#000';
+    ctx.font = `600 32px ${SANS}`;
+    ctx.fillText(`${label} ${unit}`, x + 230 + bw + 22, by + 55);
+  });
+}
+
+/** three figures side by side, then a session in progress */
+async function threeMoves(ctx, lang, moves) {
+  const size = 300;
+  for (let i = 0; i < 3; i++) await figureTile(ctx, moves[i][0], moves[i][1], 90 + i * (size + 36), 214, size, moves[i][2]);
+  phone(ctx, await screen(lang, 'session'), 1180, 50, 720);
+}
+
 const compose = {
   async 'how-to'(ctx, lang, d) {
     // three moves of the guide, picked for poses that read at a glance (the held moment, the stretched muscle glowing)
@@ -250,16 +306,36 @@ const compose = {
     weeks(ctx, d, 130, 290, 860);
     phone(ctx, await screen(lang, 'home'), 1180, 50, 720);
   },
+  async duration(ctx, lang) {
+    timeline(ctx, lang, 90, 160, 1000);
+    phone(ctx, await screen(lang, 'home'), 1180, 50, 720);
+  },
+  async middle(ctx, lang, d) {
+    await threeMoves(ctx, lang, [
+      ['frog_A', d.exercises.frog_A, 0.45],
+      ['horseStance_A', d.exercises.horseStance_A, 0.3],
+      ['supportedSplit_middle_handsNear', SUPPORTED[lang], 0.2],
+    ]);
+  },
+  async front(ctx, lang, d) {
+    await threeMoves(ctx, lang, [
+      ['lowLunge_A', d.exercises.lowLunge_A, 0.45],
+      ['halfSplit_A', d.exercises.halfSplit_A, 0.45],
+      ['supportedSplit_front_handsNear', SUPPORTED[lang], 0.2],
+    ]);
+  },
   async measure(ctx, lang, d) {
     measuredPhoto(ctx, 80, 130, 1000, 580, d.goals.front.name);
     phone(ctx, await screen(lang, 'measure'), 1180, 50, 720);
   },
 };
 
+const only = process.argv.slice(2);
 for (const [lang, d] of Object.entries(dicts)) {
   await mkdir(here(`../src/assets/guides/${lang}/`), { recursive: true });
   await mkdir(here('../public/og/guides/'), { recursive: true });
   for (const [id, draw] of Object.entries(compose)) {
+    if (only.length && !only.includes(id)) continue;
     const c = createCanvas(W, H),
       ctx = c.getContext('2d');
     ctx.fillStyle = BG;

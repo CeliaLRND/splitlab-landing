@@ -3,7 +3,7 @@ title: den Spagat in Grad messen
 seoTitle: Spagat messen · dein Winkel in Grad, mit einem Foto
 description: Warum du deinen Spagat besser in Grad als in Zentimetern misst, wie dir ein zuverlässiges Foto gelingt und wie du den Winkel abliest.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 „Noch fünfzehn Zentimeter“ sagen die meisten, wenn sie ihren Spagat beschreiben, und ungenauer geht es kaum. Ein Winkel in Grad zeigt dir viel klarer, wo du stehst.
@@ -37,4 +37,4 @@ Selbst dann liefern zwei Fotos derselben Position nie genau denselben Winkel, re
 
 ## und dann?
 
-Wenn du deinen Winkel kennst, weißt du, wo du startest. Trainiere kurz und regelmäßig mit der Methode Anspannen-Entspannen und mach jede Woche ein neues Foto, um zu sehen, wie die Grad steigen.
+Wenn du deinen Winkel kennst, weißt du, wo du startest. Trainiere kurz und regelmäßig mit der [Methode, um den Spagat zu lernen](/de/guides/spagat-lernen/), und mach jede Woche ein neues Foto, um zu sehen, wie die Grad steigen.

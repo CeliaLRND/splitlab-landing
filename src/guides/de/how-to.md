@@ -1,18 +1,25 @@
 ---
 title: Spagat lernen
-seoTitle: Spagat lernen (Front- oder Seitspagat) · Methode und Übungen
-description: Front- oder Seitspagat, was dich wirklich bremst, die Methode Anspannen-Entspannen und die Übungen, die dich weiterbringen, ohne dass es wehtut.
+seoTitle: 'Spagat lernen: die Methode für den Einstieg'
+description: Wähle zwischen Front- und Seitspagat und komm mit der Methode Anspannen-Entspannen weiter, ohne dass es wehtut.
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 Für den Spagat musst du nicht von Natur aus beweglich sein. Mit einer vernünftigen Methode und regelmäßigem Training kommen die meisten ans Ziel, wenn sie sich die nötige Zeit lassen. Hier steht, was funktioniert und womit du nur Zeit verlierst.
 
 ## Front- oder Seitspagat?
 
-Beim Frontspagat ist ein Bein vorn, das andere hinten, und die Hüfte zeigt nach vorn. Beim Seitspagat streckst du die Beine zu beiden Seiten aus, der Oberkörper zeigt nach vorn.
+|  | Frontspagat | Seitspagat |
+| --- | --- | --- |
+| Position | Ein Bein vorn, das andere hinten | Ein Bein auf jeder Seite |
+| Wo es zieht | Rückseite des vorderen Oberschenkels, Vorderseite der hinteren Hüfte | Innenseite der Oberschenkel |
+| Was bremsen kann | Ein Bein, das oft steifer ist | Die Form der Hüfte |
+| Passt, wenn | du anfängst und unsicher bist | du ihn für Sport oder Tanz brauchst |
 
 Den Frontspagat schaffen die meisten früher. Der Seitspagat hängt stärker von der Form deiner Hüfte ab, deshalb erreichen manche nie 180°, egal wie viel sie trainieren. Such dir für den Anfang einen aus. Wenn du beide gleichzeitig übst, verteilst du deine Kraft auf zu viel.
+
+Hast du dich entschieden, geht es weiter mit den [Übungen für den Frontspagat](/de/guides/frontspagat/) oder den [Übungen für den Seitspagat](/de/guides/seitspagat/).
 
 ## was dich wirklich bremst
 
@@ -22,7 +29,7 @@ Viele denken an einen „zu kurzen“ Muskel. Meist bremst aber dein Nervensyste
 
 ## die Methode: anspannen, dann entspannen
 
-Wenn du eine Dehnung einfach hältst und wartest, bis sie nachgibt, kommst du auch weiter, nur langsam. Schneller geht es, wenn du den gedehnten Muskel anspannst und dann loslässt.
+Du spannst den gedehnten Muskel an und lässt dann los, um etwas tiefer zu sinken. In einer [Übersicht über 77 Studien](https://pubmed.ncbi.nlm.nih.gov/37301370/) brachten diese Art zu dehnen und gehaltene Dehnungen mehr Bewegungsumfang als federnde. Beides funktioniert also, die App nutzt das Erste.
 
 1. Geh in die Dehnung, bis du eine deutliche, aber erträgliche Spannung spürst.
 2. Drück 5 bis 6 Sekunden lang mit halber Kraft in den Boden, ohne dich zu bewegen.
@@ -57,4 +64,4 @@ Zehn Minuten an fünf Tagen pro Woche bringen mehr als eine Stunde am Sonntag. F
 
 ## wie lange dauert es?
 
-Das hängt von deinem Ausgangspunkt ab, von deinem Alter, deinem Sport und davon, wie regelmäßig du trainierst. Rechne eher in Wochen und Monaten als in Tagen. Wie weit du bist, siehst du, wenn du einmal pro Woche ohne Aufwärmen deinen Winkel misst und auf den Trend schaust. Steigen die Grad, funktioniert die Methode für dich.
+Das hängt von deinem Ausgangspunkt ab, von deinem Alter, deinem Sport und davon, wie regelmäßig du trainierst. Rechne eher in Wochen und Monaten als in Tagen: Im Ratgeber [wie lange es bis zum Spagat dauert](/de/guides/wie-lange-dauert-spagat/) schätzt du deine eigene Dauer. Wie weit du bist, siehst du, wenn du einmal pro Woche ohne Aufwärmen deinen Winkel misst und auf den Trend schaust. Steigen die Grad, funktioniert die Methode für dich.
